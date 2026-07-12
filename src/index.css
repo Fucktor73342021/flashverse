@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --black: #1a1a1a;
+    --near-black: #0f0f0f;
+    --white: #f5f0e8;
+    --gold: #c8a96e;
+    --gold-bright: #e0c998;
+    --gold-muted: #8a7a5a;
+    --parchment: #d4c9a8;
+    --surface: #252525;
+    --surface-light: #333333;
+    --error-red: #ff4d4d;
+    --plant-green: #6db33f;
+    --plant-green-muted: #4a7a2f;
+
+    --background: 0 0% 6%;
+    --foreground: 40 23% 93%;
+    --card: 0 0% 15%;
+    --card-foreground: 40 23% 93%;
+    --popover: 0 0% 15%;
+    --popover-foreground: 40 23% 93%;
+    --primary: 40 35% 61%;
+    --primary-foreground: 0 0% 6%;
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 40 23% 93%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 37 20% 57%;
+    --accent: 40 35% 61%;
+    --accent-foreground: 0 0% 6%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 40 35% 61%;
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    background-color: var(--near-black);
+    color: var(--white);
+    font-family: "Geist", sans-serif;
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "DM Serif Display", serif;
+    font-weight: 400;
+  }
+}
